@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MBTI Museum – Home</title>
+<style>
+    body {
+        margin: 0;
+        overflow: hidden;
+        font-family: 'Menlo', monospace;
+    }
+
+    /* 全屏背景图（你的 home.png） */
+    .bg {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        background: url("./assets/img/home.png") center/cover no-repeat;
+    }
+
+    /* ENTER 点击透明区域（覆盖图片上的 ENTER） */
+    .enter-btn {
+        position: absolute;
+        left: 50%;
+        bottom: 8%;
+        width: 260px;
+        height: 90px;
+        transform: translateX(-50%);
+        cursor: pointer;
+        background: rgba(255,0,0,0); /* 完全透明 */
+    }
+
+    /* loading 背景层 */
+    .loading-screen {
+        position: fixed;
+        inset: 0;
+        background: #b6bcc7; /* 网站的灰色背景 */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+        z-index: 10;
+    }
+
+    /* 上方圆圈加载 */
+    .loader-circle {
+        width: 50px;
+        height: 50px;
+        border: 6px solid #ddd;
+        border-top-color: #000;
+        border-radius: 50%;
+        animation: spin 0.7s linear infinite;
+        margin-bottom: 20px;
+    }
+
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+
+    /* 像素风 LOADING 文本 */
+    .pixel-loading {
+        font-family: 'Courier New', monospace;
+        font-size: 28px;
+        letter-spacing: 3px;
+        color: black;
+        text-shadow: 1px 1px 0px #fff;
+        animation: pixelBlink 0.8s steps(2, start) infinite;
+    }
+
+    @keyframes pixelBlink {
+        0% { opacity: 0.2; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.06); }
+        100% { opacity: 0.2; transform: scale(1); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- 背景 -->
+<div class="bg"></div>
+
+<!-- 点击 ENTER 区 -->
+<div class="enter-btn" id="enter"></div>
+
+<!-- Loading 层 -->
+<div class="loading-screen" id="loading">
+    <div class="loader-circle"></div>
+    <div class="pixel-loading">LOADING...</div>
+</div>
+
+<script>
+    document.getElementById("enter").onclick = function () {
+        const loading = document.getElementById("loading");
+
+        loading.style.opacity = "1";
+        loading.style.pointerEvents = "auto";
+
+        // 1.2 秒后跳转
+        setTimeout(() => {
+            window.location.href = "posters.html";
+        }, 1200);
+    };
+</script>
+
+</body>
+</html>

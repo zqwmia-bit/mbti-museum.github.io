@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>MBTI Posters</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #b8bec9;
+  }
+
+  /* 维持长图比例显示 */
+  .page-wrapper {
+    position: relative;
+    width: 100vw;
+    height: calc(100vw * 3500 / 1920); /* 根据长图高度调整 */
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .bg-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* 海报透明点击区域：通用样式 */
+  .hotspot {
+    position: absolute;
+    cursor: pointer;
+    background: rgba(255, 0, 0, 0); /* 完全透明，但可点击 */
+    z-index: 10;
+  }
+</style>
+</head>
+
+<body>
+<div class="page-wrapper">
+
+  <!-- 长图背景 -->
+  <img src="assets/img/posters.png" class="bg-img">
+
+  <!-- ===============================
+       点击海报区域（按顺序匹配 16 格）
+       每个区域按百分比定位
+       =============================== -->
+
+  <!-- 第一行 -->
+  <a href="types/ESFP.html"  class="hotspot" style="left: 6.2%;  top: 22%; width: 18%; height: 22%;"></a>
+  <a href="types/ESTP.html"  class="hotspot" style="left: 28%;   top: 22%; width: 18%; height: 22%;"></a>
+  <a href="types/ESFJ.html"  class="hotspot" style="left: 49.8%; top: 22%; width: 18%; height: 22%;"></a>
+  <a href="types/ESTJ.html"  class="hotspot" style="left: 71.5%; top: 22%; width: 18%; height: 22%;"></a>
+
+  <!-- 第二行 -->
+  <a href="types/ENFP.html"  class="hotspot" style="left: 6.2%;  top: 47%; width: 18%; height: 22%;"></a>
+  <a href="types/ENTP.html"  class="hotspot" style="left: 28%;   top: 47%; width: 18%; height: 22%;"></a>
+  <a href="types/ENFJ.html"  class="hotspot" style="left: 49.8%; top: 47%; width: 18%; height: 22%;"></a>
+  <a href="types/ENTJ.html"  class="hotspot" style="left: 71.5%; top: 47%; width: 18%; height: 22%;"></a>
+
+  <!-- 第三行 -->
+  <a href="types/ISFP.html"  class="hotspot" style="left: 6.2%;  top: 72%; width: 18%; height: 22%;"></a>
+  <a href="types/ISTP.html"  class="hotspot" style="left: 28%;   top: 72%; width: 18%; height: 22%;"></a>
+  <a href="types/ISFJ.html"  class="hotspot" style="left: 49.8%; top: 72%; width: 18%; height: 22%;"></a>
+  <a href="types/ISTJ.html"  class="hotspot" style="left: 71.5%; top: 72%; width: 18%; height: 22%;"></a>
+
+  <!-- 第四行 -->
+  <a href="types/INFP.html"  class="hotspot" style="left: 6.2%;  top: 97%; width: 18%; height: 22%;"></a>
+  <a href="types/INTP.html"  class="hotspot" style="left: 28%;   top: 97%; width: 18%; height: 22%;"></a>
+  <a href="types/INFJ.html"  class="hotspot" style="left: 49.8%; top: 97%; width: 18%; height: 22%;"></a>
+  <a href="types/INTJ.html"  class="hotspot" style="left: 71.5%; top: 97%; width: 18%; height: 22%;"></a>
+
+</div>
+</body>
+</html>
